@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSieve — Black Friday &amp; Cyber Monday 2026 Deal Finder</title>
+<meta name="description" content="29 real Black Friday and Cyber Monday 2026 deals, checked November 28, 2026. Every deal has the store, the sale price, the usual price, the discount, a store link and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand"><span class="brand-mark">▦</span> DealSieve</p>
+    <h1>Black Friday &amp; Cyber Monday 2026 — the deals that are actually deals</h1>
+    <p class="lede">29 deals from Amazon, Best Buy, Target and Walmart. Every price was
+    checked on <strong id="checked-date">November 28, 2026</strong>, and every deal
+    carries an honest verdict — <em>Lowest ever</em> only when a source says so,
+    otherwise Strong, Good or Routine by discount size. Sales run through Cyber
+    Monday, November 30 — some doorbusters end sooner.</p>
+    <p class="stats">
+      <span><strong id="stat-deals">29</strong> deals checked</span>
+      <span><strong id="stat-saved">$6,993</strong> total savings if you bought them all</span>
+      <span><strong id="stat-avg">38%</strong> average discount</span>
+      <span><strong id="stat-stores">4</strong> stores</span>
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="controls" class="controls" aria-label="Search and filter deals">
+    <label class="search-label">Search
+      <input id="q" type="search" placeholder="Try “airpods”, “TV”, “lego”…" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="cat"><option value="">All categories</option></select>
+    </label>
+    <label>Store
+      <select id="store"><option value="">All stores</option></select>
+    </label>
+    <label>Minimum discount
+      <select id="min">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+        <option value="60">60% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="score">Best deal score</option>
+        <option value="pct">Biggest % off</option>
+        <option value="saved">Most dollars saved</option>
+        <option value="price">Lowest price</option>
+      </select>
+    </label>
+  </section>
+
+  <div id="view"></div>
+
+  <section class="method" aria-label="How we check a deal">
+    <h2>How we check a deal</h2>
+    <ol>
+      <li><strong>Read the price from a published source.</strong> Every price on
+      this page comes from a deals roundup or the store's own Black Friday
+      release, published November 24–28, 2026 — never from memory.</li>
+      <li><strong>Cross-check it.</strong> Where two sources named the same deal,
+      both prices had to agree. Four deals on this page are listed at two or
+      more stores, so you can see who is actually cheapest.</li>
+      <li><strong>Give an honest verdict.</strong> <span class="verdict verdict-lowest">Lowest ever</span>
+      means a named source called the price a record low. Otherwise the verdict
+      is by discount alone: 40%+ is <span class="verdict verdict-strong">Strong deal</span>,
+      20–39% is <span class="verdict verdict-good">Good deal</span>, under 20% is
+      <span class="verdict verdict-routine">Routine sale</span>.</li>
+      <li><strong>Show the evidence.</strong> Every deal page names its source and
+      links to it, so you can check the price yourself before buying.</li>
+    </ol>
+    <p class="fine">Prices change fast during Black Friday weekend, and doorbusters
+    sell out. Best Buy's Black Friday sale ends Saturday, November 28; Walmart's
+    and Target's end Sunday, November 29; Amazon's runs through Cyber Monday,
+    November 30. Always re-check the store page before buying. DealSieve is not
+    affiliated with any store named here.</p>
+  </section>
+
+  <section class="sources" aria-label="Sources">
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://www.theshortcut.com/p/black-friday-deals" target="_blank" rel="noopener">The Shortcut — Black Friday deals 2026</a> (prices checked Fri, Nov 27)</li>
+      <li><a href="https://beebulletin.com/black-friday-sale-dates-by-store/" target="_blank" rel="noopener">BeeBulletin — Black Friday Deals 2026 Still Live</a> (checked Nov 28)</li>
+      <li><a href="https://www.popsci.com/gear/amazon-black-friday-deals-2026/" target="_blank" rel="noopener">Popular Science — 200+ Amazon Black Friday deals</a> (updated Nov 24)</li>
+      <li><a href="https://www.tradingview.com/news/benzinga:4abf2922c094b:0-black-friday-2026-tech-deals-airpods-pro-3-for-149-65-inch-tvs-for-228-and-laptops-under-450-at-major-retailers/" target="_blank" rel="noopener">Benzinga via TradingView — Black Friday 2026 Tech Deals</a> (Nov 27)</li>
+      <li><a href="https://www.hunt4freebies.com/best-black-friday-deals-2026/" target="_blank" rel="noopener">Hunt4Freebies — Best Black Friday Deals 2026, Live List</a> (updated Nov 27)</li>
+      <li><a href="https://9to5google.com/2026/11/12/deals-smarttag-3-chromebook-walmart-early-black-friday/" target="_blank" rel="noopener">9to5Google — Deals: SmartTag 3, Chromebook, Walmart early Black Friday</a> (Nov 12)</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>DealSieve · Black Friday &amp; Cyber Monday 2026 · Prices checked November 28, 2026 ·
+  Not affiliated with Amazon, Best Buy, Target, Walmart or any other store.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
